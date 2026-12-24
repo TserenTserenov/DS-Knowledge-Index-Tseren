@@ -4,3 +4,8 @@ __pycache__/
 # flock target for scripts/new-post.py post_number allocation (WP-502) —
 # an empty marker file, never meaningful content, must never be committed.
 scripts/.new-post.lock
+
+# Forum account exports (personal messages, drafts, profile with session IPs):
+# keep them outside the repo; posts_to_markdown.py reads the csv from a local copy.
+data/csv/user_archive.csv
+preferences.json
