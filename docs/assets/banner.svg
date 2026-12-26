@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Knowledge Index</title>
+  <desc id="description">Posts and drafts by Tseren Tserenov, 2020–2026</desc>
+  <rect width="1200" height="300" rx="18" fill="#26343b"/>
+  <rect x="72" y="62" width="72" height="6" rx="3" fill="#d8a26a"/>
+  <text x="72" y="137" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="54" font-weight="650" letter-spacing="-1">Knowledge Index</text>
+  <text x="72" y="190" fill="#e8edef" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26">Posts and drafts by Tseren Tserenov, 2020–2026</text>
+  <text x="72" y="239" fill="#d8a26a" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" letter-spacing="2">PERSONAL DEVELOPMENT  ·  SYSTEMS  ·  WORK WITH AI</text>
+  <rect x="1010" y="60" width="120" height="145" rx="8" fill="#26343b" stroke="#5c7079" stroke-width="3"/>
+  <rect x="975" y="80" width="120" height="145" rx="8" fill="#26343b" stroke="#5c7079" stroke-width="3"/>
+  <rect x="940" y="100" width="120" height="145" rx="8" fill="#26343b" stroke="#d8a26a" stroke-width="3"/>
+  <line x1="962" y1="135" x2="1036" y2="135" stroke="#e8edef" stroke-width="4" stroke-linecap="round"/>
+  <line x1="962" y1="160" x2="1020" y2="160" stroke="#e8edef" stroke-width="4" stroke-linecap="round"/>
+  <line x1="962" y1="185" x2="1036" y2="185" stroke="#e8edef" stroke-width="4" stroke-linecap="round"/>
+  <line x1="962" y1="210" x2="1000" y2="210" stroke="#e8edef" stroke-width="4" stroke-linecap="round"/>
+</svg>

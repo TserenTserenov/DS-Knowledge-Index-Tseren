@@ -1,4 +1,23 @@
+![Knowledge Index — posts and drafts by Tseren Tserenov](docs/assets/banner.svg)
+
 # Knowledge Index / Индекс знаний
+
+**English overview.** Posts and drafts by Tseren Tserenov on personal development, systems thinking, and working with AI. The texts are mostly in Russian and sorted by year and month: start with [`docs/2026`](docs/2026/), or read [Tseren's manifesto in English](https://tserenov.com/library/manifesto/). The rest of this page documents the publishing workflow.
+
+## Start reading / С чего начать
+
+| Post (RU) | About |
+|---|---|
+| [Концепция IWE и Платформы Aisystant: основные идеи и принципы](docs/2026/03-%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C/13-10-2026-10-23-iwe-concept-short-version/13-10-1-club-2026-10-23.md) | a personal AI environment in 27 short ideas |
+| [Какая ИИ-среда нужна вашей работе](docs/2026/03-%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C/14-10-2026-10-24-ai-environment-variants/14-10-1-club-2026-10-24.md) | choosing between a vendor's environment, a template, and your own |
+| [Неудачное слово «защита»](docs/2026/02-%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C/07-11-2026-11-23-defense-is-the-wrong-word/07-11-1-club-2026-11-23.md) | talking about your real state instead of passing an exam |
+| [Заблокировали в Claude. Что дальше](docs/2026/02-%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C/08-11-2026-11-24-blocked-in-claude-what-next/08-11-1-club-2026-11-24.md) | why an environment on your own disk survives a vendor's block |
+
+[Все посты 2026 года по месяцам](docs/README.md) · [Библиотека на tserenov.com](https://tserenov.com/ru/library/) · [Канал в Telegram](https://t.me/systemsthinkinglife)
+
+---
+
+# Как устроен репозиторий
 
 Персональный индекс знаний — репозиторий для структурированного хранения, организации и повторного использования накопленных знаний.
 
@@ -8,7 +27,7 @@
 
 ## Концепция
 
-Система основана на [Концепции Индексатора знаний](https://github.com/aisystant/ecosystem-development/blob/main/0.OPS/0.9.Inbox/%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%86%D0%B8%D1%8F%20%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B9.md) и адаптирована для персонального использования.
+Система основана на Концепции Индексатора знаний (внутренний документ Aisystant) и адаптирована для персонального использования.
 
 ### Принципы
 
